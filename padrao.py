@@ -8,7 +8,7 @@ st.divider()
 
 # Listas de opções (você pode adicionar mais disciplinas se precisar)
 SERIES = ["6º Ano", "7º Ano", "8º Ano", "9º Ano"]
-DISCIPLINAS = ["L.P.", "Matemática", "Ciências", "História", "Geografia", "Inglês", "Arte", "Educação Física"]
+DISCIPLINAS = ["Produção de Texto", "Matemática", "Ciências", "Ciências A", "Ciências B", "Ciências C", "Leitura e Interpretação", "História", "Geografia", "Inglês", "Arte", "Educação Física"]
 TIPOS = ["dose mínima", "dose para leão", "Padrão"]
 
 c1, c2 = st.columns(2)
